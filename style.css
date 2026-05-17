@@ -1,0 +1,224 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+nav{
+     position: fixed;
+    width: 100%;
+    padding: 20px;
+    top: 0;
+    left: 0;
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    backdrop-filter: blur(10px);
+   align-items: center;
+   z-index: 1;
+}
+.aa{
+    text-decoration: none;
+    color: gray;
+}
+a{
+    text-decoration: none;
+    color: gray;
+}
+
+.img1{
+    width: 20px;
+    
+}
+.img2{
+    width: 30px;
+    height: 30px;
+}
+main{
+    padding-top: 100px;
+}
+.h1{
+    position: relative;
+    left: 70px;
+    font-size: 50px;
+    margin: 5px;
+}
+.hw{
+     position: relative;
+    left: 70px;
+    font-size: 50px;
+    margin: 5px;
+}
+.p{
+    margin: 5px;
+    font-size: 20px;
+}
+.amu{
+    position: relative;
+    left: 550px;
+    
+}
+button{
+    background-color: rgb(0, 0, 255);
+    padding: 10px 30px;
+    border-radius: 20px;
+    color: white;
+    border: none;
+    margin: 5px;
+}
+.white{
+    border: 1px solid blue;
+    color: blue;
+    background-color: white;
+}
+.glavar{
+    background-color: rgba(240, 239, 239, 0.687);
+}
+.mackbook{
+    position: relative;
+    left: 500px;
+}
+.p1{
+    position: relative;
+    left: 90px;
+    font-size: 25px;
+}
+.blue{
+    background-color: rgb(0, 0, 255);
+    padding: 10px 30px;
+    border-radius: 20px;
+    color: white;
+    border: none;
+    margin: 5px;
+    position: relative;
+    left: 90px;
+}
+.white1{
+     border: 1px solid blue;
+    color: blue;
+    background-color: white;
+    position: relative;
+    left: 100px;
+}
+.parent1{
+    position: relative;
+    left: 500px;
+}
+.h2{
+    position: relative;
+    left: 120px;
+    font-size: 50px;
+    margin: 5px;
+}
+
+.foot{
+    display: flex;
+    flex-direction: column;
+  gap: 10px;
+  position: relative;
+  left: 250px;
+}
+.oxi{
+    font-size: 18px;
+}
+.footer{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    position: absolute;
+    left: 450px;
+    top: 1435px;
+}
+.hh{
+    font-size: 15px;
+}
+.foter1{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    position: absolute;
+    left: 700px;
+    top: 1435px;
+}
+.oxiron{
+     display: flex;
+    flex-direction: column;
+    gap: 10px;
+    position: absolute;
+    left: 900px;
+    top: 1435px;
+}
+@media(max-width:700px){
+   nav{
+     
+    width: 300px;
+    
+   }
+   main{
+    padding-top: 60px;
+   }
+   .img2{
+    display: none;
+   }
+    .aa{
+        display: none;
+    }
+    .amu{
+        left: 29px;
+    }
+    .glavar{
+         background-color: rgba(240, 239, 239, 0.687);
+    }
+    .mackbook{
+        left: 29px;
+    }
+    .mackb{
+        width: 300px;
+    }
+    .h1{
+        font-size: 30px;
+    left: 90px;
+    margin: 1px;
+    }
+    .hw{
+        font-size: 30px;
+    left: 40px;
+    margin: 1px;
+    }
+    .p1{
+        left: 10px;
+    margin: 1px;
+    }
+    .blue{
+        left: 20px;
+    }
+    .white1{
+        left: 20px;
+        
+    }
+    .parent1{
+        left: 29px;
+    }
+    .h2{
+        left: 60px;
+        font-size: 30px;
+    }
+    .ipad{
+        left: 0px;
+        width: 300px;
+    }
+    .foot{
+        left: 10px;
+    }
+    .oxi{
+        font-size: 14px;
+    }
+    .footer{ top: 1100px;
+        left: 150px;
+    }
+    .foter1{
+        display: none;
+    }
+    .oxiron{
+        display: none;
+    }
+}
